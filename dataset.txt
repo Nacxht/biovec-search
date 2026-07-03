@@ -1,0 +1,2 @@
+Dataset yang digunakan:
+https://www.kaggle.com/datasets/kanchana1990/biomedical-research-abstracts-20242026
